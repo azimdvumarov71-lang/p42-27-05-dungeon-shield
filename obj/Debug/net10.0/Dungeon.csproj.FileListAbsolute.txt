@@ -1,0 +1,15 @@
+C:\Users\Admin\p42-27-05-dungeon-shield\bin\Debug\net10.0\Dungeon.exe
+C:\Users\Admin\p42-27-05-dungeon-shield\bin\Debug\net10.0\Dungeon.deps.json
+C:\Users\Admin\p42-27-05-dungeon-shield\bin\Debug\net10.0\Dungeon.runtimeconfig.json
+C:\Users\Admin\p42-27-05-dungeon-shield\bin\Debug\net10.0\Dungeon.dll
+C:\Users\Admin\p42-27-05-dungeon-shield\bin\Debug\net10.0\Dungeon.pdb
+C:\Users\Admin\p42-27-05-dungeon-shield\obj\Debug\net10.0\Dungeon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\p42-27-05-dungeon-shield\obj\Debug\net10.0\Dungeon.AssemblyInfoInputs.cache
+C:\Users\Admin\p42-27-05-dungeon-shield\obj\Debug\net10.0\Dungeon.AssemblyInfo.cs
+C:\Users\Admin\p42-27-05-dungeon-shield\obj\Debug\net10.0\Dungeon.csproj.CoreCompileInputs.cache
+C:\Users\Admin\p42-27-05-dungeon-shield\obj\Debug\net10.0\Dungeon.sourcelink.json
+C:\Users\Admin\p42-27-05-dungeon-shield\obj\Debug\net10.0\Dungeon.dll
+C:\Users\Admin\p42-27-05-dungeon-shield\obj\Debug\net10.0\refint\Dungeon.dll
+C:\Users\Admin\p42-27-05-dungeon-shield\obj\Debug\net10.0\Dungeon.pdb
+C:\Users\Admin\p42-27-05-dungeon-shield\obj\Debug\net10.0\Dungeon.genruntimeconfig.cache
+C:\Users\Admin\p42-27-05-dungeon-shield\obj\Debug\net10.0\ref\Dungeon.dll

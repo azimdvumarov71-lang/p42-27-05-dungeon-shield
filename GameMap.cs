@@ -8,6 +8,7 @@ public class GameMap
     public const char FloorTile = '.';          // пол
     public const char ExitTile = '>';           // выход из подземелья
     public const char ShopTile = '$';           // здесь стоит торговец
+    public const char TrapTile = '^';           // ловушка
 
     private readonly string[] _rows;            // _rows[y] — строка карты номер y, _rows[y][x] — её символ номер x
 
@@ -44,6 +45,12 @@ public class GameMap
     public bool IsExit(int x, int y)
     {
         return IsInside(x, y) && TileAt(x, y) == ExitTile;
+    }
+
+    // Стоит ли на клетке (x, y) ловушка.
+    public bool IsTrap(int x, int y)
+    {
+        return IsInside(x, y) && TileAt(x, y) == TrapTile;
     }
 
     public bool IsShop(int x, int y)
